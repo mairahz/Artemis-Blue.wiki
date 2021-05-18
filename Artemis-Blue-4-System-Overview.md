@@ -2,4 +2,4 @@
 **Block Diagram**
 
 
-(![Block Diagram](https://github.com/mairahz/Artemis-Blue/blob/main/systemdiagram.png))
+![Block Diagram](https://github.com/mairahz/Artemis-Blue/blob/main/systemdiagram.png)
