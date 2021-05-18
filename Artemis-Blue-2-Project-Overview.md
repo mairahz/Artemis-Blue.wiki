@@ -1,0 +1,3 @@
+## Project Overview
+### Project Description
+The purpose of this project is to build an outdoor GPS dead-reckoning with lorawan. It involves tracking a person using the Dragino Lorawan Module. A static beacon network will be created using the thing:52 for RSSI ranging and a dead-reckoning model with kalman filtering will be used. Lastly, a web dashboard viewer showing the current location will also be created. Scenarios that this project will be useful in would be for things such as tracking animals and tracking movements of a person. 
